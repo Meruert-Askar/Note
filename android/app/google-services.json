@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "804002581880",
+    "project_id": "note-meru-aray",
+    "storage_bucket": "note-meru-aray.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804002581880:android:5c48779d87feb15c954c8d",
+        "android_client_info": {
+          "package_name": "com.example.note"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgvTusAYu3UnvnJrTtOXVYvhDZXA8JXMg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
